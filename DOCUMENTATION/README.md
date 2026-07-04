@@ -1,0 +1,7 @@
+# CRYPTYTEXT MOBILE APP PROJECT 
+  
+This is a project that I intend to create. It is going to be a mobile app that works for across platforms. The app is intended to be used as a way to encrypt text so that no one else can read it but the people who have the app to help them decrypt the text. The name of the mobile app is CryptyText.  
+It will be created using C#. This is because I am trying to solidify my C# programming skills, and this seemed like the best way to learn some new things to get a better grasp of the language. It will be created using the MAUI.NET package. Also, this choice is because I want to up my C# skills, developing mobile apps using C#. Apps that can work across platforms.  
+This application is going to be a Single Page Application (SAP). It shall not require any additional pages. All that the user can do in this app is paste some text message, encrypt or decrypt it, and then copy it. They can also clear the dialog boxes.  
+Within the app, text can be written in English preferably, then encrypted. The encrypted can then be copied and pasted into the messaging app being used, e.g. WhatsApp, and the send to the other person or persons. On the receiving end, the receiver(s) can then copy that encrypted text, paste it into the app, then decrypt it to actually read the text that was initially written.  
+The application will operate offline, unless otherwise, and will contain no ads. This will allow for faster operation of the application.  
