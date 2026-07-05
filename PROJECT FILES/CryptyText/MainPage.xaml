@@ -64,7 +64,7 @@
 			<!-- TEXT BOX -->
 			<Frame Grid.Row="0" BackgroundColor="#1C1C1C" BorderColor="#333333" CornerRadius="12" Padding="12">
 				<Grid RowDefinitions="Auto,*,Auto" RowSpacing="8">
-					<Label Text="Text box" FontAttributes="Bold" FontSize="16" TextColor="White" />
+					<Label Text="Message" FontAttributes="Bold" FontSize="16" TextColor="White" />
 
 					<ScrollView Grid.Row="1">
 						<Editor x:Name="InputEditor"
@@ -86,7 +86,7 @@
 			<!-- RESULT BOX -->
 			<Frame Grid.Row="1" BackgroundColor="#1C1C1C" BorderColor="#333333" CornerRadius="12" Padding="12">
 				<Grid RowDefinitions="Auto,*,Auto" RowSpacing="8">
-					<Label Text="Decrypted or encrypted text" FontAttributes="Bold" FontSize="16" TextColor="White" />
+					<Label Text="Response" FontAttributes="Bold" FontSize="16" TextColor="White" />
 
 					<ScrollView Grid.Row="1">
 						<Editor x:Name="ResultEditor"
